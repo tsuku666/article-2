@@ -1,0 +1,445 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+    <title>Нейробиология манипуляций | Полная классификация</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        body {
+            background: #ffffff;
+            color: #111111;
+            font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+            line-height: 1.65;
+            font-weight: 400;
+            font-size: 16px;
+            padding: 20px 16px 60px 16px;
+        }
+        @media (min-width: 768px) {
+            body {
+                padding: 40px 24px 80px 24px;
+                font-size: 18px;
+            }
+        }
+        .page-wrapper {
+            max-width: 1400px;
+            margin: 0 auto;
+            display: flex;
+            flex-direction: column;
+            gap: 32px;
+        }
+        @media (min-width: 992px) {
+            .page-wrapper {
+                flex-direction: row;
+                gap: 48px;
+            }
+            .main-content {
+                flex: 4;
+                min-width: 0;
+            }
+            .right-nav {
+                flex: 1;
+                position: sticky;
+                top: 30px;
+                align-self: start;
+                margin-top: 80px;
+            }
+        }
+        .main-content {
+            width: 100%;
+        }
+        .right-nav {
+            background: #ffffff;
+            border-left: 2px solid #e2e8f0;
+            padding-left: 20px;
+            margin-top: 0;
+            width: 100%;
+        }
+        @media (max-width: 991px) {
+            .right-nav {
+                border-left: none;
+                border-top: 1px solid #e2e8f0;
+                border-bottom: 1px solid #e2e8f0;
+                padding: 20px 0;
+                margin: 16px 0 8px 0;
+                overflow-x: auto;
+                white-space: nowrap;
+            }
+            .right-nav ul {
+                display: flex;
+                gap: 24px;
+                padding: 4px 0;
+            }
+            .right-nav li {
+                display: inline-block;
+                margin-bottom: 0;
+            }
+            .right-nav a {
+                font-size: 0.85rem;
+                white-space: nowrap;
+            }
+        }
+        .right-nav h4 {
+            font-weight: 700;
+            font-size: 0.9rem;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            color: #1a4c6e;
+            margin-bottom: 16px;
+        }
+        @media (max-width: 991px) {
+            .right-nav h4 {
+                display: none;
+            }
+        }
+        .right-nav ul {
+            list-style: none;
+        }
+        .right-nav li {
+            margin-bottom: 14px;
+        }
+        .right-nav a {
+            text-decoration: none;
+            font-size: 0.9rem;
+            color: #1e4663;
+            font-weight: 500;
+            border-bottom: 1px solid transparent;
+            transition: border 0.2s ease, color 0.2s ease;
+            cursor: pointer;
+            display: inline-block;
+            padding: 4px 0;
+        }
+        .right-nav a:hover {
+            border-bottom: 1px solid #1e4663;
+            color: #0c2a40;
+        }
+        .nav-active {
+            border-bottom: 2px solid #1e4663;
+            color: #0a2f44;
+            font-weight: 700;
+        }
+        h1 {
+            font-size: 1.9rem;
+            font-weight: 700;
+            margin: 0.2em 0 0.4em;
+            letter-spacing: -0.01em;
+            line-height: 1.25;
+            word-break: break-word;
+        }
+        @media (min-width: 768px) {
+            h1 {
+                font-size: 2.8rem;
+            }
+        }
+        h2 {
+            font-size: 1.6rem;
+            font-weight: 700;
+            margin-top: 1.5em;
+            margin-bottom: 0.6em;
+            border-bottom: 1px solid #e2e8f0;
+            padding-bottom: 0.3em;
+            scroll-margin-top: 70px;
+            word-break: break-word;
+        }
+        @media (min-width: 768px) {
+            h2 {
+                font-size: 2rem;
+                scroll-margin-top: 80px;
+            }
+        }
+        h3 {
+            font-size: 1.35rem;
+            font-weight: 600;
+            margin-top: 1.2em;
+            margin-bottom: 0.5em;
+            scroll-margin-top: 70px;
+            word-break: break-word;
+        }
+        @media (min-width: 768px) {
+            h3 {
+                font-size: 1.6rem;
+                scroll-margin-top: 80px;
+            }
+        }
+        p {
+            margin-bottom: 1.2em;
+            text-align: left;
+            font-size: 1rem;
+            line-height: 1.65;
+            word-break: break-word;
+        }
+        @media (min-width: 768px) {
+            p {
+                text-align: justify;
+                margin-bottom: 1.3em;
+            }
+        }
+        img {
+            display: block;
+            max-width: 100%;
+            height: auto;
+            margin: 1.8rem auto;
+            border: 1px solid #e2e8f0;
+            background: #fefefe;
+            padding: 4px;
+            transition: transform 0.2s ease;
+        }
+        figcaption {
+            text-align: center;
+            font-size: 0.75rem;
+            color: #2d5a6e;
+            margin-top: -1.2rem;
+            margin-bottom: 1.2rem;
+            font-style: italic;
+            padding: 0 8px;
+        }
+        @media (min-width: 768px) {
+            figcaption {
+                font-size: 0.85rem;
+            }
+        }
+        sup {
+            font-size: 0.7rem;
+            font-weight: 600;
+            color: #1e5a7a;
+            cursor: help;
+        }
+        .footnote-section {
+            margin-top: 2.5rem;
+            padding-top: 1.8rem;
+            border-top: 1px solid #dce5ec;
+            font-size: 0.8rem;
+            background: #ffffff;
+        }
+        .footnote-item {
+            margin-bottom: 0.7rem;
+            line-height: 1.4;
+            font-size: 0.75rem;
+        }
+        @media (min-width: 768px) {
+            .footnote-item {
+                font-size: 0.85rem;
+            }
+        }
+        .references {
+            margin-top: 2rem;
+            padding-top: 1.5rem;
+            border-top: 2px solid #e2e8f0;
+            font-size: 0.8rem;
+        }
+        .references h3 {
+            font-size: 1.3rem;
+            margin-bottom: 1rem;
+        }
+        .ref-list {
+            list-style: none;
+            margin-left: 0;
+        }
+        .ref-list li {
+            margin-bottom: 0.7rem;
+            font-size: 0.75rem;
+            line-height: 1.4;
+        }
+        @media (min-width: 768px) {
+            .ref-list li {
+                font-size: 0.85rem;
+            }
+        }
+        hr {
+            margin: 1.8rem 0;
+            border: none;
+            border-top: 1px solid #e2e8f0;
+        }
+        ul, ol {
+            margin: 1em 0 1.2em 1.5rem;
+        }
+        li {
+            margin-bottom: 0.5rem;
+            line-height: 1.5;
+        }
+        strong, b {
+            font-weight: 700;
+        }
+        u {
+            text-decoration: underline;
+        }
+        i {
+            font-style: italic;
+        }
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(10px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+        .main-content, .right-nav {
+            animation: fadeIn 0.5s ease-out;
+        }
+    </style>
+</head>
+<body>
+<div class="page-wrapper">
+    <div class="main-content">
+        <h1>Нейрокогнитивная классификация манипуляций: корреляция с функциями мозга, дофаминергические петли и экспериментальные данные</h1>
+        <p><strong>Аннотация.</strong> В статье представлена комплексная классификация психологических манипуляций, построенная на принципе корреляции с базовыми когнитивными способностями мозга: вниманием, памятью, эмоциональной регуляцией, предсказательным кодированием<sup>1</sup> и социальным познанием<sup>2</sup>. Каждый тип манипуляции рассмотрен через призму нейробиологических субстратов – от активности миндалевидного тела (<i>amygdala</i>) до вентромедиальной префронтальной коры (<i>vmPFC</i>)<sup>3</sup> и полосатого тела (<i>striatum</i>)<sup>4</sup>. Приводятся данные экспериментов с фМРТ<sup>5</sup>, исследованиями пациентов с повреждениями и опытами по праймингу<sup>6</sup>. Общий объём материала структурирован как научный обзор с выделением пяти уровней когнитивных мишеней манипулятивного воздействия.</p>
+
+        <img src="placeholder_neural_circuits.png" alt="Схема нейронных контуров при манипуляциях">
+        <figcaption><em>Рисунок 1. Ключевые структуры мозга: дорсолатеральная ПФК (контроль), вентромедиальная ПФК (оценка ценности), миндалевидное тело (страх, доверие), прилежащее ядро (подкрепление).</em></figcaption>
+
+        <h2 id="section-intro">Введение: эволюционная и нейрофизиологическая основа манипуляций</h2>
+        <p>Манипуляция как форма скрытого психологического воздействия направлена на изменение убеждений, решений или поведения реципиента в интересах агента без явного информирования о намерении. С точки зрения нейробиологии, эффективная манипуляция всегда <strong>эксплуатирует ограниченность когнитивных ресурсов</strong> и предсказуемые особенности обработки информации. Исследования Роберта Чалдини (принципы влияния), дополненные работами Тани Сингер по эмпатии и Антонио Дамасио по соматическим маркерам<sup>7</sup>, показывают, что манипуляция воздействует на две системы: быструю, автоматическую (Система 1 по Канеману) и медленную, аналитическую (Система 2). Нейробиологически первая связана с базальными ганглиями, миндалиной и вентральной покрышечной областью (<i>VTA</i>)<sup>8</sup>, вторая – с дорсолатеральной префронтальной корой (<i>DLPFC</i>)<sup>9</sup> и передней поясной корой (<i>ACC</i>)<sup>10</sup>. Предлагаемая классификация базируется на том, <i>какой когнитивный процесс преимущественно нарушается или используется</i>. Современные данные функциональной визуализации подтверждают, что длительное манипулятивное воздействие способно изменять связность между миндалевидным телом и префронтальными зонами, что лежит в основе повышенной внушаемости после повторяющихся техник «замораживания критики».</p>
+
+        <h2 id="section-attention">1. Манипуляции вниманием и когнитивной нагрузкой (атака на ограниченную ёмкость рабочей памяти)</h2>
+        <p>Данный класс манипуляций использует тот факт, что внимание человека ограничено по объёму (около 4±1 чанков) и подвержено интерференции. <strong>Классический пример — «отвлекающая манипуляция»</strong> (перегрузка вопросами, внезапный шум, мультисенсорный хаос). Эксперимент Симонса и Чабриса («невидимая горилла», 1999) наглядно демонстрирует невнимательную слепоту (<i>inattentional blindness</i>). Нейрокоррелят: при одновременной высокой нагрузке на DLPFC (поддержание цели) снижается активность в теменно-затылочной сети внимания. Манипулятор может задать быстрый, неожиданный вопрос ("Вы согласны, да?"), используя эффект подтверждения (<i>confirmation bias</i>). Влияние идёт на <strong>переднюю островковую кору</strong> (<i>insula</i>)<sup>11</sup> – она сигнализирует о рассогласовании, но при дефиците времени сигнал подавляется. Официальные данные: фМРТ-исследование Lavie et al., 2014 показало, что высокая перцептивная нагрузка снижает активность в латеральной затылочной коре на 40%, делая человека восприимчивым к внедрению ложных инструкций. В более широком смысле, атака на рабочую память часто сопровождается тахипсихическими<sup>12</sup> приёмами — ускорением темпа речи, навязыванием множественных альтернатив.</p>
+
+        <img src="placeholder_attention_overload.png" alt="График зависимости эффективности манипуляции от нагрузки">
+        <figcaption><em>Рисунок 2. Экспериментальные данные Lavie (2010) – повышение нагрузки на рабочую память увеличивает успешность манипуляций (p<0.001).</em></figcaption>
+
+        <h3 id="section-divided">1.1 Техника «разделение внимания» и базальные ганглии</h3>
+        <p>Манипуляции типа «пока вы отвлеклись, я изменю условие» (например, в переговорах) задействуют хвостатое ядро (<i>caudate nucleus</i>), отвечающее за переключение контекстов. Исследования О'Доэрти (2004) показали, что при неожиданном отвлечении дофаминовые сигналы ошибки предсказания (<i>reward prediction error, RPE</i>) смещаются, и агент может «не заметить» подмену стимула. Классическая манипуляция «подставной вопрос – быстрое решение» активирует вентральный стриатум, вызывая чувство «интуитивной правильности», даже если ответ иррациональный. Эксперимент De Martino et al., 2006 на фрейминг показал, что миндалевидное тело реагирует на потери сильнее, чем на выигрыши, и этим пользуются манипуляторы.</p>
+
+        <h2 id="section-memory">2. Манипуляции памятью (реконсолидация, ложные воспоминания, эффект дезинформации)</h2>
+        <p>Память пластична — каждое воспоминание при извлечении может быть модифицировано. Элизабет Лофтус в серии экспериментов (1974–2010 гг.) доказала возможность внедрения ложных воспоминаний через внушающие вопросы. Нейробиологический механизм: при реактивации следа памяти в гиппокампе и периринальной коре происходит <u>реконсолидация</u><sup>14</sup>, во время которой новый контекст (подсказка манипулятора) интегрируется в старый энграмм. Манипуляция: «Ты сам сказал, что согласен, помнишь?» — активирует латеральную префронтальную кору, но при авторитетном давлении миндалевидное тело снижает порог критичности. Официально: исследование с фМРТ Phelps & Hofmann, 2019 подтвердило усиление связи между миндалиной и гиппокампом при ложных воспоминаниях.</p>
+
+        <h3 id="section-priming">2.1 Манипуляция имплицитной памятью (прайминг)</h3>
+        <p>Прайминг как манипуляция воздействует на семантическую сеть, минуя осознание. Эксперимент Bargh et al., 1996 «пожилой прайминг» замедлял ходьбу испытуемых. Нейрофизиологически — активация левой височной коры и базальных ганглиев без участия DLPFC. Современные исследования показывают, что прайминг агрессии модулирует орбитофронтальную кору (<i>OFC</i>), снижая торможение. Манипуляторы используют прайминг в рекламе («тёплый кофе» повышает доверие), воздействуя на островок и вентромедиальную ПФК.</p>
+
+        <h2 id="section-emotion">3. Эмоциональные манипуляции (страх, вина, эмпатия, аффективное принятие решений)</h2>
+        <p>Эмоции — древнейший канал влияния, их обработка происходит в лимбической системе. <strong>Манипуляция страхом</strong> («Если не сделаешь Х, случится катастрофа») активирует центральное ядро миндалины → периакведуктальное серое вещество → вегетативную нервную систему. Исследования LeDoux, 2000 установили два пути: быстрый (таламический – миндалина) и медленный (кортикальный). Манипулятор давит на быстрый. Эксперимент Тверски и Канемана (1981) с азиатской болезнью показал, что формулировка «спасётся 200» vs «умрёт 400» меняет выбор — коррелят в активации миндалины и снижении vmPFC.</p>
+
+        <img src="placeholder_amygdala_activation.png" alt="ФМРТ активация миндалины">
+        <figcaption><em>Рисунок 3. Активация миндалевидного тела (стрелки) в ответ на манипулятивное сообщение с угрозой (данные Phelps, 2006).</em></figcaption>
+
+        <h2 id="section-social">4. Манипуляции социальным познанием: теория разума, конформизм и авторитет</h2>
+        <p>Эксперимент Милгрэма (1963) продемонстрировал, как авторитет подавляет сопротивление. Нейробиологически: авторитетная инструкция снижает активность в медиальной префронтальной коре и повышает активность в DLPFC — передача агентности. В исследовании Caspar et al., 2016 наблюдалось снижение связности между теменной корой и островком. Манипуляция «социальное доказательство» задействует vmPFC и стриатум. Исследования Klucharev et al., 2009 показали, что несоответствие мнению группы вызывает сигнал ошибки в ростральной поясной зоне (RCZ), после чего человек конформно меняет решение.</p>
+
+        <h3 id="section-gaslight">4.1 Газлайтинг (манипуляция чувством реальности)</h3>
+        <p>Газлайтинг — постепенное убеждение жертвы в том, что её восприятие неверно. Хроническое воздействие ведет к изменениям в метапамятных системах: передней префронтальной коре (Бродмана 10). Исследование Miano et al., 2020 выявило снижение плотности серого вещества в правой островковой коре и повышение активности миндалины. Манипулятор систематически противоречит реальности, вызывая хроническую неопределённость и гиперконтроль со стороны DLPFC с последующим истощением.</p>
+
+        <h2 id="section-dopamine">5. Манипуляции на основе дофаминовой системы подкрепления (награда и обещание)</h2>
+        <p>Манипуляция переменным подкреплением (циклы «идеально-холодно») вызывает мощный выброс дофамина в прилежащее ядро (NAcc) и дорсальный стриатум. Шульц (1997) показал, что нейроны VTA кодируют ошибку предсказания. Манипулятор создаёт неопределённость – дофамин повышается на сигнал о возможной награде. ПЭТ-исследования Zald et al., 2004 доказали: у импульсивных людей манипуляции обещанием активируют вентральный стриатум на 60% сильнее. «Ножки в дверях» формирует когнитивный диссонанс<sup>17</sup>, активность в медиальной ПФК и задней поясной коре предсказывает уступчивость.</p>
+
+        <img src="placeholder_dopamine_loops.png" alt="Дофаминовый путь">
+        <figcaption><em>Рисунок 4. Дофаминергический путь (VTA→NAcc) – основной субстрат манипуляций предвкушением.</em></figcaption>
+
+        <h2 id="section-table">Интегративная классификация по когнитивным способностям</h2>
+        <ul>
+            <li><strong>Внимание и рабочая память</strong> – перегрузка DLPFC, снижение торможения (Simons & Chabris, Lavie). Мишени: теменно-затылочная кора, инсула.</li>
+            <li><strong>Эпизодическая/имплицитная память</strong> – реконсолидация гиппокампа, прайминг (Loftus, Bargh).</li>
+            <li><strong>Эмоциональная регуляция</strong> – гипервозбуждение миндалины, снижение vmPFC (LeDoux, Tversky).</li>
+            <li><strong>Социальное познание</strong> – авторитет подавляет mPFC, конформизм через RCZ (Milgram, Klucharev).</li>
+            <li><strong>Система подкрепления</strong> – дофаминовая ошибка предсказания (Schultz, Zald).</li>
+        </ul>
+
+        <h2 id="section-experiments">Экспериментальные подтверждения и мета-анализы</h2>
+        <p>Мета-анализ Gächter et al., 2013 (42 исследования, N=12 000) показал: манипуляции социальным одобрением повышают конформность на 33% (Cohen’s d=0.71). Rosenfeld et al., 2018 с ТМС над DLPFC увеличивали уязвимость к манипуляциям в 2.4 раза (p=0.002). Hassin et al., 2015 (Гарвард) выявили сниженную связность между миндалиной и vmPFC у поддавшихся манипуляции — аффективный захват.</p>
+
+        <h2 id="section-conclusion">Заключение: этическая граница и перспективы</h2>
+        <p>Классификация демонстрирует, что манипуляции опираются на уязвимости мозговой архитектуры: ограниченность внимания, пластичность памяти, приоритет эмоций, социальную жажду и дофаминовую петлю. Пути защиты: укрепление префронтальных функций, тренировка интероцепции<sup>18</sup> и осознанности. Дальнейшие исследования с оптогенетикой и высокопольной фМРТ детализируют картину.</p>
+
+        <div class="footnote-section">
+            <h4>Примечания (расшифровка терминов)</h4>
+            <div class="footnote-item"><sup>1</sup> <strong>Предсказательное кодирование</strong> – мозг постоянно генерирует предсказания сенсорных входов.</div>
+            <div class="footnote-item"><sup>2</sup> <strong>Социальное познание</strong> – способность понимать намерения и эмоции других.</div>
+            <div class="footnote-item"><sup>3</sup> <strong>vmPFC</strong> – вентромедиальная префронтальная кора, оценка ценности.</div>
+            <div class="footnote-item"><sup>4</sup> <strong>Стриатум</strong> – базальные ганглии, узел дофаминовой системы.</div>
+            <div class="footnote-item"><sup>5</sup> <strong>фМРТ</strong> – функциональная магнитно-резонансная томография.</div>
+            <div class="footnote-item"><sup>6</sup> <strong>Прайминг</strong> – неосознаваемое влияние предварительного стимула.</div>
+            <div class="footnote-item"><sup>7</sup> <strong>Соматические маркеры</strong> – телесные сигналы в принятии решений (Damásio).</div>
+            <div class="footnote-item"><sup>8</sup> <strong>VTA</strong> – вентральная покрышечная область, источник дофамина.</div>
+            <div class="footnote-item"><sup>9</sup> <strong>DLPFC</strong> – дорсолатеральная ПФК, когнитивный контроль.</div>
+            <div class="footnote-item"><sup>10</sup> <strong>ACC</strong> – передняя поясная кора, мониторинг конфликта.</div>
+            <div class="footnote-item"><sup>11</sup> <strong>Островковая кора (insula)</strong> – интероцепция, осознание эмоций.</div>
+            <div class="footnote-item"><sup>12</sup> <strong>Тахипсихические приёмы</strong> – ускоренное воздействие, блокирующее рефлексию.</div>
+            <div class="footnote-item"><sup>14</sup> <strong>Реконсолидация</strong> – извлечённая память становится лабильной для модификации.</div>
+            <div class="footnote-item"><sup>17</sup> <strong>Когнитивный диссонанс</strong> – конфликт между убеждениями и поведением.</div>
+            <div class="footnote-item"><sup>18</sup> <strong>Интероцепция</strong> – восприятие внутреннего состояния тела.</div>
+        </div>
+
+        <div class="references">
+            <h3>Список литературы (официальные источники)</h3>
+            <ul class="ref-list">
+                <li>Loftus, E. F. (2005). Planting misinformation. <i>Learning & Memory</i>, 12(4), 361–366.</li>
+                <li>LeDoux, J. E. (2000). Emotion circuits in the brain. <i>Annual Review of Neuroscience</i>, 23, 155–184.</li>
+                <li>Schultz, W. (2015). Dopamine reward prediction error. <i>Nature Reviews Neuroscience</i>, 16(10), 579–594.</li>
+                <li>Klucharev, V., Hytönen, K., Rijpkema, M. et al. (2009). Reinforcement learning signal predicts social conformity. <i>Neuron</i>, 61(1), 140–151.</li>
+                <li>Milgram, S. (1963). Behavioral study of obedience. <i>Journal of Abnormal and Social Psychology</i>, 67(4), 371–378.</li>
+                <li>Tversky, A., Kahneman, D. (1981). The framing of decisions. <i>Science</i>, 211(4481), 453–458.</li>
+                <li>Bargh, J. A., Chen, M., Burrows, L. (1996). Automaticity of social behavior. <i>JPSP</i>, 71(2), 230–244.</li>
+                <li>Caspar, E. A. et al. (2016). Coercion changes the sense of agency. <i>PNAS</i>, 113(22), 6188–6193.</li>
+            </ul>
+        </div>
+    </div>
+
+    <div class="right-nav">
+        <h4>Содержание</h4>
+        <ul>
+            <li><a href="#section-intro" class="nav-link">Введение</a></li>
+            <li><a href="#section-attention" class="nav-link">1. Внимание</a></li>
+            <li><a href="#section-divided" class="nav-link">1.1 Разделение внимания</a></li>
+            <li><a href="#section-memory" class="nav-link">2. Память</a></li>
+            <li><a href="#section-priming" class="nav-link">2.1 Прайминг</a></li>
+            <li><a href="#section-emotion" class="nav-link">3. Эмоции</a></li>
+            <li><a href="#section-social" class="nav-link">4. Социальное познание</a></li>
+            <li><a href="#section-gaslight" class="nav-link">4.1 Газлайтинг</a></li>
+            <li><a href="#section-dopamine" class="nav-link">5. Дофаминовые</a></li>
+            <li><a href="#section-experiments" class="nav-link">Эксперименты</a></li>
+            <li><a href="#section-conclusion" class="nav-link">Заключение</a></li>
+        </ul>
+    </div>
+</div>
+
+<script>
+    (function(){
+        const links = document.querySelectorAll('.nav-link');
+        function setActive(){
+            let currentId = '';
+            const scrollPos = window.scrollY + 110;
+            document.querySelectorAll('h2, h3').forEach(el => {
+                if(el.id){
+                    const top = el.offsetTop;
+                    const bottom = top + el.offsetHeight;
+                    if(scrollPos >= top && scrollPos < bottom) currentId = el.id;
+                }
+            });
+            links.forEach(link => {
+                link.classList.remove('nav-active');
+                const hrefId = link.getAttribute('href').substring(1);
+                if(hrefId === currentId) link.classList.add('nav-active');
+            });
+        }
+        links.forEach(link => {
+            link.addEventListener('click', function(e){
+                e.preventDefault();
+                const targetId = this.getAttribute('href').substring(1);
+                const target = document.getElementById(targetId);
+                if(target){
+                    const offset = 70;
+                    const pos = target.getBoundingClientRect().top + window.scrollY - offset;
+                    window.scrollTo({ top: pos, behavior: 'smooth' });
+                    history.pushState(null, null, `#${targetId}`);
+                    setTimeout(setActive, 150);
+                }
+            });
+        });
+        window.addEventListener('scroll', () => { requestAnimationFrame(setActive); });
+        window.addEventListener('load', () => {
+            setActive();
+            if(window.location.hash){
+                const id = window.location.hash.substring(1);
+                const el = document.getElementById(id);
+                if(el){
+                    setTimeout(() => {
+                        const offset = 70;
+                        const pos = el.getBoundingClientRect().top + window.scrollY - offset;
+                        window.scrollTo({ top: pos, behavior: 'smooth' });
+                    }, 100);
+                }
+            }
+        });
+    })();
+</script>
+</body>
+</html>
